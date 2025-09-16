@@ -6,7 +6,7 @@ export default defineConfig({
   server: {
     proxy: {
       "/ai": {
-        target: "http://localhost:3000", // your backend server
+        target: "https://ai-codedebuggerandfixer-backend.onrender.com", // your backend server
         changeOrigin: true,
         secure: false,
       },
